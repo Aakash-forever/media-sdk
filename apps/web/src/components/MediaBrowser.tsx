@@ -60,7 +60,7 @@ export function MediaBrowser() {
     items,
     loading,
     hasMore,
-    onItemPress: (_, index) => {
+    onItemPress: (_item, index: number) => {
       open(index);
     },
     onLoadMore: loadMore,

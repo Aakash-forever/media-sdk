@@ -1,9 +1,4 @@
-import type {
-  MediaPhoto,
-  MediaResponse,
-  MediaSingleResponse,
-  MediaVideo,
-} from "./types";
+import type { MediaPhoto, MediaResponse, MediaVideo } from "./types";
 
 import type {
   PexelsPhoto,

@@ -1,14 +1,11 @@
 import type {
   MediaItem as CoreMediaItem,
+  MediaVideoFile,
 } from "@media-sdk/core";
 
-import type {
-  MediaItem as UIMediaItem,
-} from "@media-sdk/ui-react";
+import type { MediaItem as UIMediaItem } from "@media-sdk/ui-react";
 
-export function toUIMediaItem(
-  item: CoreMediaItem
-): UIMediaItem {
+export function toUIMediaItem(item: CoreMediaItem): UIMediaItem {
   if (item.type === "photo") {
     return {
       id: item.id,
@@ -21,10 +18,8 @@ export function toUIMediaItem(
     };
   }
 
-  const videoFile =
-    item.videoFiles.find(
-      (file) => file.quality === "hd"
-    ) ??
+  const videoFile: MediaVideoFile | undefined =
+    item.videoFiles.find((file: MediaVideoFile) => file.quality === "hd") ??
     item.videoFiles[0];
 
   return {
