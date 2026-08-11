@@ -1,0 +1,17 @@
+node_modules/
+**/dist/
+**/build/
+**/*.log
+**/.DS_Store
+**/Thumbs.db
+*.env
+*.env.*
+apps/web/.env.local
+.idea/
+.vscode/
+*.tmp
+*.temp
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
